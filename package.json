@@ -6,7 +6,7 @@
     "test": "pnpm -r build && tsm node_modules/uvu/bin.js test"
   },
   "devDependencies": {
-    "@changesets/changelog-github": "^1.0.1",
+    "@changesets/changelog-github": "^2.0.0",
     "@changesets/cli": "^3.0.3",
     "astro": "^7.4.13",
     "prettier": "^3.10.1",
