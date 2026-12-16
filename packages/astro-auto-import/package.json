@@ -32,7 +32,7 @@
   ],
   "devDependencies": {
     "@types/node": "^26.6.12",
-    "astro": "^7.5.0",
+    "astro": "^7.5.1",
     "mdast-util-mdx": "^3.0.0",
     "satteri": "^0.11.7",
     "typescript": "^7.0.2",
